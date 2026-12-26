@@ -1,0 +1,106 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sentirix"
+dynamic = ["version"]
+description = "Official Python SDK for Sentirix.ai — Structured Amazon & E-Commerce Data API (500M+ products, 1B+ historical reviews, 10B+ price & BSR points)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+  { name = "Sentirix.ai", email = "contact@sentirix.ai" },
+]
+keywords = [
+  "sentirix",
+  "amazon",
+  "amazon-api",
+  "amazon-data-api",
+  "amazon-reviews-api",
+  "amazon-product-api",
+  "amazon-keyword-api",
+  "ecommerce-data",
+  "keepa-alternative",
+  "rainforest-api-alternative",
+  "mcp",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = [
+  "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+zstd = [
+  "zstandard>=0.22.0",
+]
+pandas = [
+  "pandas>=2.0.0",
+]
+all = [
+  "zstandard>=0.22.0",
+  "pandas>=2.0.0",
+]
+dev = [
+  "pytest>=8.0.0",
+  "pytest-asyncio>=0.24.0",
+  "ruff>=0.6.0",
+  "mypy>=1.11.0",
+  "zstandard>=0.22.0",
+]
+
+[project.urls]
+Homepage = "https://sentirix.ai"
+Documentation = "https://sentirix.ai/api-reference"
+Repository = "https://github.com/Sentirix-AI/sentirix-python"
+Issues = "https://github.com/Sentirix-AI/sentirix-python/issues"
+Changelog = "https://github.com/Sentirix-AI/sentirix-python/blob/main/CHANGELOG.md"
+"Data Catalog" = "https://sentirix.ai/data"
+"MCP Server" = "https://sentirix.ai/mcp"
+
+[tool.hatch.version]
+path = "src/sentirix/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sentirix"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src",
+  "/tests",
+  "/examples",
+  "/README.md",
+  "/CHANGELOG.md",
+  "/LICENSE",
+  "/pyproject.toml",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_unused_ignores = true

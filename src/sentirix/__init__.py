@@ -1,0 +1,60 @@
+"""Official Python SDK for Sentirix.ai — Structured Amazon & E-Commerce Data API."""
+
+from ._version import __version__
+from .client import AsyncSentirixClient, SentirixClient
+from .exceptions import (
+    AuthenticationError,
+    ErrorDetail,
+    InsufficientCreditsError,
+    NetworkError,
+    NotFoundError,
+    RateLimitError,
+    SentirixError,
+    ServerError,
+    ValidationError,
+)
+from .models import (
+    FieldSchema,
+    Filter,
+    FilterInput,
+    Operator,
+    Pagination,
+    QueryResponse,
+    ResponseMeta,
+    SortDirection,
+    TableSchema,
+    eq,
+    gte,
+    in_,
+    like,
+    lte,
+)
+
+__all__ = [
+    "__version__",
+    "SentirixClient",
+    "AsyncSentirixClient",
+    "Filter",
+    "FilterInput",
+    "Operator",
+    "SortDirection",
+    "eq",
+    "in_",
+    "like",
+    "gte",
+    "lte",
+    "QueryResponse",
+    "Pagination",
+    "ResponseMeta",
+    "TableSchema",
+    "FieldSchema",
+    "ErrorDetail",
+    "SentirixError",
+    "AuthenticationError",
+    "InsufficientCreditsError",
+    "NotFoundError",
+    "ValidationError",
+    "RateLimitError",
+    "ServerError",
+    "NetworkError",
+]
