@@ -1,11 +1,11 @@
 # Changelog
 
-All notable changes to `sentirix` will be documented in this file.
+All notable changes to `sentirix-data` will be documented in this file.
 
 ## [0.1.0] - 2026-12-26
 
 ### Added
-- Initial release of the official `sentirix` Python SDK.
+- Initial release of the official `sentirix-data` Python SDK (importable as `sentirix`).
 - Synchronous (`SentirixClient`) and asynchronous (`AsyncSentirixClient`) clients powered by `httpx`.
 - Strict schema-driven `query()` protocol support and automatic pagination via `iter_query()`.
 - 0-credit live schema discovery via `list_tables()` and `get_schema()`.

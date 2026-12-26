@@ -1,7 +1,7 @@
 # Sentirix Python SDK
 
-[![PyPI version](https://img.shields.io/pypi/v/sentirix.svg)](https://pypi.org/project/sentirix/)
-[![Python versions](https://img.shields.io/pypi/pyversions/sentirix.svg)](https://pypi.org/project/sentirix/)
+[![PyPI version](https://img.shields.io/pypi/v/sentirix-data.svg)](https://pypi.org/project/sentirix-data/)
+[![Python versions](https://img.shields.io/pypi/pyversions/sentirix-data.svg)](https://pypi.org/project/sentirix-data/)
 [![CI](https://github.com/Sentirix-AI/sentirix-python/actions/workflows/ci.yml/badge.svg)](https://github.com/Sentirix-AI/sentirix-python/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/Sentirix-AI/sentirix-python/blob/main/LICENSE)
 
@@ -19,7 +19,7 @@ Query **500M+ Amazon products**, **1B+ multi-year historical customer reviews (a
 - **Full Type Safety**: PEP 561 typed (`py.typed`), strict dataclasses, typed filter builders (`eq`, `in_`, `like`, `gte`, `lte`), and structured exception hierarchy.
 - **Automatic Pagination**: Stream multi-page results cleanly with `client.iter_query(...)`.
 - **0-Credit Schema Discovery**: Inspect live datasets, markets, operators, and field costs via `client.list_tables()` and `client.get_schema(table)`.
-- **Automatic Compression & Retries**: Negotiates `zstd` (when `sentirix[zstd]` is installed) or `gzip` automatically, with exponential backoff on transient `429`/`502`/`503`/`504` responses.
+- **Automatic Compression & Retries**: Negotiates `zstd` (when `sentirix-data[zstd]` is installed) or `gzip` automatically, with exponential backoff on transient `429`/`502`/`503`/`504` responses.
 - **Optional Pandas Integration**: Convert any query response directly with `response.to_dataframe()`.
 
 ---
@@ -27,19 +27,19 @@ Query **500M+ Amazon products**, **1B+ multi-year historical customer reviews (a
 ## Installation
 
 ```bash
-pip install sentirix
+pip install sentirix-data
 ```
 
 With `zstd` compression (recommended for large review/history payloads) and `pandas` support:
 
 ```bash
-pip install "sentirix[zstd,pandas]"
+pip install "sentirix-data[zstd,pandas]"
 ```
 
 Using `uv`:
 
 ```bash
-uv add sentirix
+uv add sentirix-data
 ```
 
 ---

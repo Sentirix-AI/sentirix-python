@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25.0"]
 build-backend = "hatchling.build"
 
 [project]
-name = "sentirix"
+name = "sentirix-data"
 dynamic = ["version"]
 description = "Official Python SDK for Sentirix.ai — Structured Amazon & E-Commerce Data API (500M+ products, 1B+ historical reviews, 10B+ price & BSR points)."
 readme = "README.md"

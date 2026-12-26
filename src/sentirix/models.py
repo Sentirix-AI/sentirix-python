@@ -176,7 +176,7 @@ class QueryResponse:
         except ImportError as exc:
             raise ImportError(
                 "pandas is required for to_dataframe(). "
-                "Install it with: pip install sentirix[pandas]"
+                "Install it with: pip install sentirix-data[pandas]"
             ) from exc
         return pd.DataFrame(self.data)
 
